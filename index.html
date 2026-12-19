@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe3">
+  <title>A Tiny Little Carrying Thousand feelings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-texture"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Our little love story">♡ our little story</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">♫ Play our song</button>
+  </header>
+
+  <main>
+    <!-- WELCOME PAGE -->
+    <section class="screen active" id="intro">
+      <div class="intro-card paper-card">
+        <p class="eyebrow">A little something, made just for you</p>
+        <div class="wax-seal">♡</div>
+        <h1>To my favourite<br><em>person...</em></h1>
+        <p class="intro-copy">
+          An honest confession from the deepest part of my heart, with all the love I've been holding for you.<br>
+          Will you open this little letter?
+        </p>
+        <button class="primary-btn" data-next="memories">
+          Open your letter <span>↗</span>
+        </button>
+        <p class="tiny-note">Made with love · </p>
+      </div>
+      <div class="corner-flower flower-one">✿</div>
+      <div class="corner-flower flower-two">❀</div>
+    </section>
+
+    <!-- PHOTO MEMORIES PAGE -->
+    <section class="screen" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">A few pieces of us</p>
+        <h2>Little moments,<br><em>big feelings.</em></h2>
+        <p class="section-intro">
+          Every memory with you has found a special place in my heart.
+        </p>
+      </div>
+
+      <div class="scrapbook">
+        <figure class="photo-card photo-large">
+          <img src="images/our-photo-1.jpg"
+               alt="A favourite photo of us"
+               onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+          <div class="photo-placeholder" hidden>
+            <span>♡</span>
+            <b>Add your first photo</b>
+            <small>images/our-photo-1.jpg</small>
+          </div>
+          <figcaption>Forever Grateful ♡</figcaption>
+        </figure>
+
+        <figure class="photo-card photo-small">
+          <img src="images/our-photo-2.jpg"
+               alt="Another favourite photo of us"
+               onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+          <div class="photo-placeholder" hidden>
+            <span>✿</span>
+            <b>Add another photo</b>
+            <small>images/our-photo-2.jpg</small>
+          </div>
+          <figcaption>My favourite human</figcaption>
+        </figure>
+
+        <figure class="photo-card photo-small second">
+          <img src="images/our-photo-3.jpg"
+               alt="A special moment together"
+               onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+          <div class="photo-placeholder" hidden>
+            <span>♡</span>
+            <b>Add a third photo</b>
+            <small>images/our-photo-3.jpg</small>
+          </div>
+          <figcaption>and many more to come...</figcaption>
+        </figure>
+      </div>
+
+      <div class="center-action">
+        <button class="primary-btn" data-next="letter">
+          Turn the page <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- LOVE LETTER PAGE -->
+    <section class="screen" id="letter">
+      <div class="letter-wrap">
+        <p class="eyebrow">From my heart to yours</p>
+
+        <article class="letter-paper">
+          <div class="letter-date">On Matina Pāru, with love</div>
+
+          <h2>To my<span id="hisNameLetter">love</span>,</h2>
+
+          <div class="letter-body">
+            <p>
+              Unknowingly, I fell for you in the purest way possible.
+              Every part of me wants to be with you, to hold you close
+              and share all the little moments of life with you.
+            </p>
+
+            <p>
+              Even though we cannot meet whenever we want, your smallest
+              text, your calls, or simply the feeling of your presence
+              mean more to me than you could ever imagine.
+            </p>
+
+            <p>If it's you, then distance means nothing to me.</p>
+
+            <p>
+              I don't know what life has planned for us, but I hope that
+              even when things get difficult, when life gets hard, we
+              never stop choosing each other. I hope we remain each
+              other's comfort, strength, and safe place.
+            </p>
+
+            <p>
+              Most importantly, I hope our love never fades away, no
+              matter how much time passes or how many challenges we face.
+              I don't want to lose you. I want to grow with you, make
+              memories with you, and keep loving you through every
+              chapter of life.
+            </p>
+
+            <p class="signoff">
+              I love you so, so much. <span>♡</span>
+            </p>
+          </div>
+
+          <div class="letter-signature">
+            Always yours, <span id="yourNameSign">your girl</span>
+          </div>
+        </article>
+
+        <div class="center-action">
+          <button class="primary-btn" data-next="question">
+            There's one more thing... <span>♡</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPOSAL PAGE -->
+    <section class="screen" id="question">
+      <div class="question-card paper-card">
+        <p class="eyebrow">A little question, with all my love</p>
+        <div class="big-heart">♡</div>
+
+        <h2>Will you keep<br><em>choosing me?</em></h2>
+
+        <p class="question-copy">
+          Through the distance, the ordinary days, the difficult moments,
+          and all the beautiful chapters still waiting for us...
+        </p>
+
+        <h3>Will you be my forever person?</h3>
+
+        <div class="answer-buttons">
+          <button class="primary-btn yes-btn" id="yesButton">
+            YES, ALWAYS ♡
+          </button>
+
+          <button class="soft-btn" id="hugButton">
+            Sending you a hug
+          </button>
+        </div>
+
+        <p class="answer-message" id="answerMessage" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- FINAL PAGE -->
+    <section class="screen" id="ending">
+      <div class="ending-card paper-card">
+        <p class="eyebrow">Happy Matina Pāru</p>
+        <div class="big-heart celebration">♥</div>
+
+        <h2>Here's to <em>us.</em></h2>
+
+        <p class="ending-copy">
+          Different places, one little universe. Thank you for being you.
+          I can't wait for all the memories we have yet to make.
+        </p>
+
+        <p class="forever">You + Me · One day at a time ♡</p>
+
+        <button class="soft-btn" id="replayButton">
+          Read it all again ↺
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>made with a full heart <span>♡</span></footer>
+
+  <!-- OPTIONAL BACKGROUND MUSIC -->
+  <audio id="ourSong" loop preload="none">
+    <source src="audio/our-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
